@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: grid;
+    padding: 1.5rem;
+    background-color: #d6e2f0;
+    font-family: "Outfit", sans-serif;
+    text-align: center;
+    min-height: 100svh;
+    place-items: center;
+}
+
+.qr-code {
+    width: 100%;
+    max-width: 320px;
+    padding: 1rem 1rem 2.5rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+}
+.qr-code img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.65rem;
+    margin-bottom: 1.5rem;
+}
+.qr-code h1 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+    color: #1f3251;
+    margin: 0 1rem 1rem;
+}
+.qr-code p {
+    font-size: 0.95rem;
+    line-height: 1;
+    letter-spacing: 0.15;
+    color: #68778d;
+    margin: 0 1rem;
+}
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
