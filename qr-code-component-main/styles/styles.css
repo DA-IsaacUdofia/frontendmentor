@@ -50,3 +50,14 @@ body {
 .attribution a {
     color: hsl(228, 45%, 44%);
 }
+
+@media (min-width: 768px) {
+    .card {
+        max-width: 320px;
+        margin: 0 auto;
+        padding: 0.67rem 0.67rem 1.5rem;
+        border-radius: 1.25rem;
+        box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
+        background-color: #ffffff;
+    }
+}
