@@ -7,7 +7,7 @@
 body {
     display: grid;
     padding: 1.5rem;
-    background-color: #d6e2f0;
+    background-color: #D5E1EF;
     font-family: "Outfit", sans-serif;
     text-align: center;
     min-height: 100svh;
@@ -17,8 +17,8 @@ body {
 .qr-code {
     width: 100%;
     max-width: 320px;
-    padding: 1rem 1rem 2.5rem;
-    border-radius: 1.25rem;
+    padding:  16px 16px 40px 16px;
+    border-radius: 20px;
     box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
     background-color: #ffffff;
 }
@@ -26,21 +26,21 @@ body {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 0.65rem;
-    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 24px;
 }
 .qr-code h1 {
-    font-size: 1.25rem;
-    line-height: 1.35;
-    color: #1f3251;
-    margin: 0 1rem 1rem;
+    font-size: 22px;
+    line-height: 1.2;
+    color: #1F314F;
+    font-weight: bold;
 }
 .qr-code p {
-    font-size: 0.95rem;
-    line-height: 1;
-    letter-spacing: 0.15;
-    color: #68778d;
-    margin: 0 1rem;
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: 0.2;
+    color: #68778D;
+    margin: 16px 16px 0px 16px;
 }
 .attribution {
     font-size: 0.6875rem;
@@ -52,11 +52,12 @@ body {
 }
 
 @media (min-width: 768px) {
-    .card {
+    .qr-code {
         max-width: 320px;
-        margin: 0 auto;
-        padding: 0.67rem 0.67rem 1.5rem;
-        border-radius: 1.25rem;
+        height: auto;
+        margin: 1rem;
+        padding: 16px 16px 40px 16px;
+        border-radius: 20px;
         box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
         background-color: #ffffff;
     }
